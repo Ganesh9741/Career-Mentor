@@ -1,0 +1,7 @@
+streamlit
+pypdf
+python-dotenv
+google-genai
+fpdf2
+scikit-learn
+joblib
